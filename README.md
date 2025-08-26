@@ -37,10 +37,3 @@
 
 ---
 
-## 🚀 Инструкция по запуску
-
-1. Клонируйте репозиторий:
-
-```bash
-git clone https://github.com/<your_login>/java_test_tasks.git
-cd java_test_tasks
